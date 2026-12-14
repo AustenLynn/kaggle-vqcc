@@ -1,0 +1,16 @@
+# environments and local settings
+.venv/
+.claude/
+__pycache__/
+
+# competition data, downloaded notebooks and third-party circuits (not redistributed here)
+data/
+*.kmb
+*.kmx
+chem/refit/cell11.py
+
+# generated arrays, tables and logs
+*.npz
+*.npy
+*.log
+chem/refit/o*/
