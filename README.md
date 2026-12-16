@@ -14,8 +14,8 @@ The score is the geometric mean, over the three tasks, of reference cost divided
 
 ## What this repository is
 
-It is **not** an original solution. As of 15 December 2026 the submission is a verified *public* portfolio
-(score 33.63887, rank 533 of 4,944; it was 33.63509 on 14 December), assembled from circuits other participants published under Apache-2.0.
+It is **not** an original solution. As of 16 December 2026 the submission is a verified *public* portfolio
+(score 33.63898, rank 381 of 4,945; it was 33.63509 on 14 December), assembled from circuits other participants published under Apache-2.0.
 What is here is the tooling around that:
 
 - a tracker that follows the public frontier, verifies every new file with the official verifiers, and submits only
